@@ -4,6 +4,7 @@ using namespace std;
 void solve()
 {
     vector<string> mpp;
+    string strr;
     string str;
     while (getline(cin, str))
     {
@@ -12,8 +13,9 @@ void solve()
             break;
         }
 
-        mpp.emplace_back(str);
+        strr+=str;
     }
+    mpp.emplace_back(strr);
     int count =0;
 
     for (int i = 0; i < mpp.size(); i++)
